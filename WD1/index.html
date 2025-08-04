@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillCraft Technology - Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+    html, body {
+      scroll-behavior: smooth;
+      background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+      position: relative;
+    }
+    #tsparticles {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      background-color: rgba(0, 0, 0, 0.9);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      z-index: 9999;
+    }
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 16px;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    nav a:hover {
+      background-color: #00c6ff;
+      transform: scale(1.1);
+    }
+    section {
+      min-height: 100vh;
+      padding: 120px 40px 60px;
+      color: #fff;
+      line-height: 1.8;
+      animation: fadeIn 1s ease;
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 22px;
+      max-width: 600px;
+    }
+    .form-container {
+      margin-top: 20px;
+      max-width: 500px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #00c6ff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #007ba7;
+    }
+    .icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+    .right-img {
+      width: 35%;
+      max-height: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    #home { background-color: #0f4c75; }
+    #about { background-color: #3282b8; }
+    #projects { background-color: #1b262c; }
+    #contact { background-color: #00b7c2; }
+    @media screen and (max-width: 768px) {
+      section {
+        flex-direction: column;
+        text-align: center;
+      }
+      .right-img {
+        width: 80%;
+        margin-top: 20px;
+      }
+      p {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="tsparticles"></div>
+  <header>
+    <div class="title">SKILL CRAFT TECHNOLOGY</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div>
+      <i class="fas fa-rocket icon"></i>
+      <h1>Home</h1>
+      <p>Welcome to Skill Craft Technology – your ultimate launchpad into the world of development...</p>
+      <p>The Home section is your first step into our world...</p>
+      <p>We aim to give each intern a sense of ownership...</p>
+      <p>Stay excited. This is only the beginning!</p>
+    </div>
+    <img class="right-img" src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="tech bomma">
+  </section>
+
+  <section id="about">
+    <div>
+      <i class="fas fa-users icon"></i>
+      <h1>About</h1>
+      <p>Skill Craft Technology internships are created with one goal...</p>
+      <p>This section gives you clarity on what to expect...</p>
+      <p>Our aim is to make your learning fun, impactful...</p>
+      <p>You don’t just finish tasks – you build a portfolio...</p>
+    </div>
+    <img class="right-img" src="https://cdn-icons-png.flaticon.com/512/2206/2206368.png" alt="about bomma">
+  </section>
+
+  <section id="projects">
+    <div>
+      <i class="fas fa-code icon"></i>
+      <h1>Projects</h1>
+      <p>The project section is where everything becomes real...</p>
+      <p>From navbars to animated scrolls...</p>
+      <p>The highlight of Skill Craft internships is that you get to learn by doing...</p>
+      <p>Impress yourself first – and then the rest of the world!</p>
+    </div>
+    <img class="right-img" src="https://cdn-icons-png.flaticon.com/512/1605/1605350.png" alt="projects bomma">
+  </section>
+
+  <section id="contact">
+    <div>
+      <i class="fas fa-envelope icon"></i>
+      <h1>Contact</h1>
+      <p>Reaching out is just the beginning of great collaboration...</p>
+      <p>Add email addresses, social handles, GitHub...</p>
+      <p>This section shows you care about people as much as you do about your code...</p>
+      <div class="form-container">
+        <form onsubmit="return validateForm()">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <img class="right-img" src="https://cdn-icons-png.flaticon.com/512/2950/2950671.png" alt="contact bomma">
+  </section>
+
+  <footer>
+    &copy; 2025 Skill Craft Technology. All Rights Reserved. | Connect with us on 
+    <a href="https://www.linkedin.com/company/skillcraft-technology/posts/?feedView=all" style="color:#00c6ff;">LinkedIn</a> | <a href="#" style="color:#00c6ff;">GitHub</a>
+  </footer>
+
+  <script>
+    tsParticles.load("tsparticles", {
+      fullScreen: { enable: false },
+      background: { color: "transparent" },
+      particles: {
+        number: { value: 60 },
+        color: { value: "#00c6ff" },
+        shape: { type: "circle" },
+        opacity: { value: 0.4 },
+        size: { value: 4 },
+        move: { enable: true, speed: 1 }
+      }
+    });
+
+    function validateForm() {
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+
+      if (!name || !email || !message) {
+        alert('Please fill in all fields.');
+        return false;
+      }
+      alert('Message sent successfully!');
+      return false;
+    }
+  </script>
+</body>
+</html>
